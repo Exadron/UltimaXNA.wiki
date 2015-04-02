@@ -21,7 +21,8 @@ No. UltimaXNA will not include support for running on EA's servers. Nor do the d
 UltimaXNA is programmed in C#, using the DotNet and XNA frameworks.
 
 **2.2 What are the requirements to compile UltimaXNA?**
-You will need to install Visual Studio C# 2010, the DotNET 4.0 framework, the XNA 4.0 framework, and XNA GameStudio 4.0 to compile UltimaXNA.
+
+You will need to install Visual Studio C# 2013, the DotNET 4.0 framework, the XNA 4.0 framework, and XNA GameStudio 4.0 to compile UltimaXNA.
 
 **2.3 How long has UltimaXNA been under development?**
 
