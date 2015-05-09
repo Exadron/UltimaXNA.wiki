@@ -30,4 +30,4 @@ Development started May 2009 and continued through August 2009. Development star
 
 **2.4 Will UltimaXNA run on any platform other than Windows?**
 
-No. UltimaXNA is built with DotNet and XNA, thus making it exclusively available to Windows users. There are no plans, current or future, to port UltimaXNA to MonoGame, Linux, the XBox 360, or any other platform. Since the entire UltimaXNA codebase is open source, you are free to port it yourself. However, we will not support any efforts to port the client.
+UltimaXNA is built with DotNet and XNA, making it exclusively available to Windows users. There are no plans to port UltimaXNA to MonoGame, Linux, the XBox 360, or any other platform. Since the UltimaXNA codebase is open source, you are free to fork the project and port it yourself. If you do so successfully, let us know!
