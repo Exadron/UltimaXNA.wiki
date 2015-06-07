@@ -7,5 +7,5 @@ UltimaXNA does not include the Ultima Online resource files, maps, and art, and 
 
 UltimaXNA may work with different server software; however, it is currently being tested on RunUO. The recommended installation is RunUO 2.3; this should be downloadable at https://code.google.com/p/runuo/downloads/list. UltimaXNA is not compatible with RunUO 2.4+, as this server software relies on the new resource format.
 
-# IRC
-We are available for feedback on IRC: chat.freenode.net #ultimaxna
+# Chat about UltimaXNA
+Discuss development with us with Gitter: [![Join the chat at https://gitter.im/ZaneDubya/UltimaXNA](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ZaneDubya/UltimaXNA?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
