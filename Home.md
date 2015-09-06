@@ -13,8 +13,8 @@ In Server.Misc.CurrentExpansion.cs:
 ```
 In Server.Misc.MapDefinitions.cs:
 ```
-@Line19: RegisterMap( 1, 1, 0, 7168, 4096, 0, "Trammel",		MapRules.TrammelRules );
-@Line43: MultiComponentList.PostHSFormat = false; // OSI Client Patch 7.0.9.0
+@Line19: RegisterMap( 1, 1, 0, 7168, 4096, 0, "Trammel", MapRules.TrammelRules );
+@Line43: MultiComponentList.PostHSFormat = false;
 ```
 
 # Chat about UltimaXNA
